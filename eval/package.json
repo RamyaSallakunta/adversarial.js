@@ -1,0 +1,12 @@
+{
+  "name": "adversarial-eval",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "eval": "node run_eval.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "^4.22.0"
+  }
+}
